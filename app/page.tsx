@@ -940,8 +940,8 @@ export default function Home() {
           <div className="hero-copy">
             <p className="section-kicker">Paris 12e · Plomberie & chauffage</p>
             <h1>
-              L’intervention juste,
-              <span> au bon endroit.</span>
+              Des solutions fiables,
+              <span> pour votre plomberie.</span>
             </h1>
             <p className="hero-lead">
               Recherche de fuite, débouchage, WC, robinetterie, douche,
